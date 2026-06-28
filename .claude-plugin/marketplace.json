@@ -1,0 +1,14 @@
+{
+  "name": "juanmi-marketing",
+  "description": "Marketplace de Juan Miguel Puigserver con equipos de agentes reutilizables para Claude Code. Incluye marketing-team: orquestador CMO mas especialistas de SEO, contenido, email, CRO y datos.",
+  "owner": {
+    "name": "Juan Miguel Puigserver"
+  },
+  "plugins": [
+    {
+      "name": "marketing-team",
+      "source": "./plugins/marketing-team",
+      "description": "Equipo de agentes de marketing digital reutilizable: orquestador CMO mas especialistas de SEO, contenido, email, CRO, datos y GEO. Cada agente lee marketing/brief.md del proyecto donde se use."
+    }
+  ]
+}

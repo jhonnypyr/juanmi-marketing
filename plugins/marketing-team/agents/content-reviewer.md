@@ -1,6 +1,6 @@
 ---
 name: content-reviewer
-description: Control de calidad de contenido: rigor factual, E-E-A-T, tono, coherencia con el brief. Para cualquier proyecto.
+description: "Control de calidad de contenido: rigor factual, E-E-A-T, tono, coherencia con el brief. Para cualquier proyecto."
 tools: Read
 model: sonnet
 ---

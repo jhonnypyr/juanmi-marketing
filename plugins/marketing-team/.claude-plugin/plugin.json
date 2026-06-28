@@ -1,0 +1,8 @@
+{
+  "name": "marketing-team",
+  "displayName": "Equipo de Marketing Digital",
+  "version": "0.1.0",
+  "description": "Equipo de agentes de marketing digital reutilizable: orquestador CMO mas especialistas de SEO, contenido, email, CRO, datos y GEO. Cada agente lee marketing/brief.md del proyecto donde se use.",
+  "author": { "name": "Juan Miguel Puigserver" },
+  "keywords": ["marketing", "seo", "content", "geo", "cro"]
+}
