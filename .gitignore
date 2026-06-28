@@ -1,0 +1,24 @@
+# Datos de proyecto (exports privados de GSC/GA4, no versionar)
+marketing/data/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales
+*.tmp
+*.temp
+*.log
+*~
+*.bak
+*.swp
+
+# Dependencias (por si aparecen)
+node_modules/
+
+# Entornos / editor
+.env
+.env.local
+.vscode/
+.idea/
